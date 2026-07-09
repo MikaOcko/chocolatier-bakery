@@ -108,40 +108,159 @@
         </div>
     </header>
     <!-- Main -->
-    <section class="hero">
-        <!-- on laptop -->
-        <div class="hidden md:grid bg-vanilla border border-gold border-solid p-5 m-3 rounded-3xl grid-cols-2 gap-4 ">
-            <div class="p-2 flex flex-col justify-between">
-                <p class="text-rose uppercase font-semibold mb-3 text-md">
-                    Small-batch pastries and chocolate
-                </p>
-                <h1 class="text-ink font-bold mb-3 text-5xl">
-                    Elegant backery boxes, made to order.
-                </h1>
-                <p class="text-cocoa mb-3">
-                    Choose from polished cakes, chocolate tarts, croissants, and seasonal party trays prepared for pickup.
-                </p>
-                <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 shadow-cocoa shadow-md hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">
-                    Order now
-                </button>
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <!-- on laptop -->
+            <div class="hidden md:grid bg-vanilla border border-gold border-solid p-5 m-3 rounded-3xl grid-cols-2 gap-4 ">
+                <div class="p-2 flex flex-col justify-between">
+                    <p class="text-rose uppercase font-semibold mb-3 text-md">
+                        Small-batch pastries and chocolate
+                    </p>
+                    <h1 class="text-ink font-bold mb-3 text-5xl">
+                        Elegant backery boxes, made to order.
+                    </h1>
+                    <p class="text-cocoa mb-3">
+                        Choose from polished cakes, chocolate tarts, croissants, and seasonal party trays prepared for pickup.
+                    </p>
+                    <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 shadow-cocoa shadow-md hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">
+                        Order now
+                    </button>
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="/assets/images/cake-box.jpg" alt="" class="border border-gold border-solid rounded-3xl shadow-cocoa shadow-lg">
+                </div>
             </div>
-            <div class="flex justify-center items-center">
-                <img src="/assets/images/chocolate.jpg" alt="" class="border border-gold border-solid rounded-3xl shadow-cocoa shadow-md">
+    
+            <!-- on mobile -->
+            <div class="p-4 bg-transparent md:hidden">
+                <p class="text-rose uppercase font-semibold mb-3 text-md">Small-batch pastries</p>
+                <h1 class="text-ink font-bold mb-3 text-5xl">Elegant backery boxes.</h1>
+                <p class="text-cocoa mb-3">Browse, add to cart, and place a pickup request.</p>
+                <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">Order now</button>
+                <div class="w-full my-5">
+                    <img src="/assets/images/cake-box.jpg" alt="" class="border border-gold border-solid rounded-3xl">
+                </div>
             </div>
-        </div>
+        </section>
 
-        <!-- on mobile -->
-        <div class="p-4 bg-transparent md:hidden">
-            <p class="text-rose uppercase font-semibold mb-3 text-md">Small-batch pastries</p>
-            <h1 class="text-ink font-bold mb-3 text-5xl">Elegant backery boxes.</h1>
-            <p class="text-cocoa mb-3">Browse, add to cart, and place a pickup request.</p>
-            <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">Order now</button>
-            <div class="w-screen-fit my-5">
-                <img src="/assets/images/chocolate.jpg" alt="" class="border border-gold border-solid rounded-3xl">
+        <!-- Menu -->
+        <section id="menu">
+            <!-- on laptop -->
+            <div class="hidden md:block m-3 p-5">
+                <div>
+                    <p class="text-rose uppercase font-semibold mb-3 text-md">Most ordered</p>
+                    <h2 class="text-ink font-bold mb- text-3xl">The three guests ask for first</h2>
+                </div>
+                <div class="grid grid-cols-3 gap-8 my-9">
+                    <!-- Card -->
+                    <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
+                        <img src="assets/images/chocolate-tart.jpg" alt="chocolate tart" class="w-full">
+                        <div class="px-6 py-4">
+                            <h4 class="font-bold text-xl mb-2 text-ink">
+                                Midnight Ganache Tart
+                            </h4>
+                            <p class="text-cocoa text-base">
+                                Silky dark chocolate custard, cocoa sable crust, and smoked sea salt.
+                            </p>
+                            <p class="font-bold text-xl mb-2 text-ink mt-9">
+                                $12
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card -->
+                    <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
+                        <img src="assets/images/croissants.jpg" alt="croissants" class="w-full">
+                        <div class="px-6 py-4">
+                            <h4 class="font-bold text-xl mb-2 text-ink">
+                                Vanilla Cloud Croissant
+                            </h4>
+                            <p class="text-cocoa text-base">
+                                Laminated butter pastry filled with vanilla cream and pearl sugar.
+                            </p>
+                            <p class="font-bold text-xl mb-2 text-ink mt-9">
+                                $8
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card -->
+                    <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
+                        <img src="assets/images/mini-cake.jpg" alt="croissants" class="w-full">
+                        <div class="px-6 py-4">
+                            <h4 class="font-bold text-xl mb-2 text-ink">
+                                Atelier Celebration Box
+                            </h4>
+                            <p class="text-cocoa text-base">
+                                Four polished mini cakes with rotating chocolate and fruit finishes.
+                            </p>
+                            <p class="font-bold text-xl mb-2 text-ink mt-9">
+                                $34
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
 
-    </section>
+            <!-- on mobile -->
+            <div class="flex flex-col md:hidden p-4 bg-transparent">
+                <h2 class="font-bold text-ink text-2xl mb-3">
+                    Most ordered
+                </h2>
+                <!-- Card -->
+                <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-5">
+                    <img src="assets/images/chocolate-tart.jpg" alt="chocolate tart" class="w-full">
+                    <div class="px-6 py-4">
+                        <h4 class="font-bold text-xl mb-2 text-ink">
+                            Midnight Ganache Tart
+                        </h4>
+                        <p class="text-cocoa text-base">
+                            Silky dark chocolate custard, cocoa sable crust, and smoked sea salt.
+                        </p>
+                        <p class="font-bold text-xl mb-2 text-ink mt-9">
+                            $12
+                        </p>
+                    </div>
+                </div>
+                <!-- Card -->
+                <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-5">
+                    <img src="assets/images/croissants.jpg" alt="croissants" class="w-full">
+                    <div class="px-6 py-4">
+                        <h4 class="font-bold text-xl mb-2 text-ink">
+                            Vanilla Cloud Croissant
+                        </h4>
+                        <p class="text-cocoa text-base">
+                            Laminated butter pastry filled with vanilla cream and pearl sugar.
+                        </p>
+                        <p class="font-bold text-xl mb-2 text-ink mt-9">
+                            $8
+                        </p>
+                    </div>
+                </div>
+                <!-- Card -->
+                <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-5">
+                    <img src="assets/images/mini-cake.jpg" alt="croissants" class="w-full">
+                        <div class="px-6 py-4">
+                        <h4 class="font-bold text-xl mb-2 text-ink">
+                            Atelier Celebration Box
+                        </h4>
+                        <p class="text-cocoa text-base">
+                            Four polished mini cakes with rotating chocolate and fruit finishes.
+                        </p>
+                        <p class="font-bold text-xl mb-2 text-ink mt-9">
+                            $34
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
 </body>
