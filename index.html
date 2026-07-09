@@ -55,7 +55,7 @@
             </div>
 
             <!-- Navigation desktop -->
-            <nav class="hidden md:flex flex-row w-1/2 justify-center">
+            <nav class="hidden sm:flex flex-row w-1/2 justify-center">
                 <ul class="flex flex-row gap-8">
                     <li class="text-ink hover:text-gold transition">
                         <a href="#menu">Menu</a>
@@ -73,7 +73,7 @@
             </nav>
 
             <!-- Bouton Burger -->
-            <button class="md:hidden p-1 me-2 bg-white  border-gold border-solid border rounded-3xl">
+            <button class="sm:hidden p-1 me-2 bg-white  border-gold border-solid border rounded-3xl">
                 <svg xmlns="http://www.w3.org/2000/svg"
                         class="w-6 h-6 text-ink"
                         fill="none"
@@ -87,26 +87,26 @@
                         d="M4 6h16M4 12h16M4 18h16"/>
                 </svg>
             </button>
-
-            <!-- Navigation mobile -->
-            <!-- <nav class="md:hidden">
-                <ul class="flex flex-col gap-4">
-                    <li class="text-ink hover:text-gold transition">
-                        <a href="#menu">Menu</a>
-                    </li>
-                    <li class="text-ink hover:text-gold transition">
-                        <a href="#story">Our story</a>
-                    </li>
-                    <li class="text-ink hover:text-gold transition">
-                        <a href="#order">Order</a>
-                    </li>
-                    <li class="text-ink hover:text-gold transition">
-                        <a href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </nav> -->
         </div>
+        <!-- Navigation mobile -->
+        <nav class="sm:hidden m-5">
+            <ul class="flex flex-col gap-4">
+                <li class="text-ink hover:text-gold transition">
+                    <a href="#menu">Menu</a>
+                </li>
+                <li class="text-ink hover:text-gold transition">
+                    <a href="#story">Our story</a>
+                </li>
+                <li class="text-ink hover:text-gold transition">
+                    <a href="#order">Order</a>
+                </li>
+                <li class="text-ink hover:text-gold transition">
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
     </header>
+
     <!-- Main -->
     <main>
         <!-- Hero -->
@@ -147,12 +147,12 @@
         <!-- Tending -->
         <section>
             <!-- on laptop -->
-            <div class="hidden md:block m-3 p-5">
+            <div class="hidden sm:block p-5">
                 <div>
                     <p class="text-rose uppercase font-semibold mb-3 text-md">Most ordered</p>
                     <h2 class="text-ink font-bold mb- text-3xl">The three guests ask for first</h2>
                 </div>
-                <div class="grid grid-cols-3 gap-8 my-9">
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 my-9">
                     <!-- Card -->
                     <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
                         <img src="assets/images/chocolate-tart.jpg" alt="chocolate tart" class="w-full">
@@ -201,7 +201,7 @@
                 </div>
             </div>
             <!-- on mobile -->
-            <div class="flex flex-col md:hidden p-4 bg-transparent">
+            <div class="flex flex-col sm:hidden p-4 bg-transparent">
                 <h2 class="font-bold text-ink text-2xl mb-3">
                     Most ordered
                 </h2>
@@ -255,12 +255,12 @@
         <!-- Full menu -->
         <section id="menu">
             <!-- on laptop -->
-            <div class="hidden md:block m-3 p-5">
+            <div class="hidden sm:block m-3 p-5">
                 <div>
                     <p class="text-rose uppercase font-semibold mb-3 text-md">Full menu</p>
                     <h2 class="text-ink font-bold mb- text-3xl mb-3">Ten ways to make the table feel special</h2>
                 </div>
-                <div class="grid grid-cols-5 grid-row-2 gap-6 my-9">
+                <div class="grid sm:grid-cols-2 grid-cols-3 lg:grid-cols-5 grid-row-2 gap-6 my-9">
                     <!-- Card -->
                     <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
                         <img src="" alt="croissants" class="w-full bg-beton" style="min-height: 200px;">
@@ -415,7 +415,7 @@
             </div>
 
             <!-- on mobile -->
-            <div class="flex flex-col md:hidden p-4 bg-transparent">
+            <div class="flex flex-col sm:hidden p-4 bg-transparent">
                 <h2 class="font-bold text-ink text-2xl mb-3">
                     Full menu
                 </h2>
@@ -577,8 +577,8 @@
     <!-- Footer -->
     <section id="cart">
         <!-- on laptop -->
-        <div class="hidden md:block p-5 m-3">
-            <div class="border border-gold rounded-3xl bg-white p-5">
+        <div class="hidden md:flex flex-row justify-between items-center border border-gold rounded-3xl bg-white p-5 m-5">
+            <div class="">
                 <p class="text-rose uppercase font-semibold mb-3 text-md">
                     Cart
                 </p>
@@ -592,6 +592,11 @@
                         <li class="me-3">3 items selected</li>
                     </ul>
                 </p>
+            </div>
+            <div>
+                <button class="bg-cocoa text-beton rounded-xl px-5 py-2 m-3  shadow-cocoa shadow-md hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">
+                    Checkout
+                </button>
             </div>
         </div>
         <!-- on mobile -->
