@@ -260,7 +260,7 @@
                     <p class="text-rose uppercase font-semibold mb-3 text-md">Full menu</p>
                     <h2 class="text-ink font-bold mb- text-3xl mb-3">Ten ways to make the table feel special</h2>
                 </div>
-                <div class="grid grid-cols-5 grid-row-2 gap-8 my-9">
+                <div class="grid grid-cols-5 grid-row-2 gap-6 my-9">
                     <!-- Card -->
                     <div class="border border-gold rounded-3xl bg-white shadow-md overflow-hidden mb-3">
                         <img src="" alt="croissants" class="w-full bg-beton" style="min-height: 200px;">
@@ -575,15 +575,31 @@
     </main>
 
     <!-- Footer -->
-    <footer id="cart">
+    <section id="cart">
         <!-- on laptop -->
-
+        <div class="hidden md:block p-5 m-3">
+            <div class="border border-gold rounded-3xl bg-white p-5">
+                <p class="text-rose uppercase font-semibold mb-3 text-md">
+                    Cart
+                </p>
+                <h1 class="text-ink font-bold mb-3 text-3xl">
+                    Your bakery cart
+                </h1>
+                <p class="text-cocoa mb-3">
+                    <ul class="flex flex-row ">
+                        <li class="me-3">2x Midnight Ganache Tart</li>
+                        <li class="me-3">1x Vanilla Cloud Croissant</li>
+                        <li class="me-3">3 items selected</li>
+                    </ul>
+                </p>
+            </div>
+        </div>
         <!-- on mobile -->
         <div class="flex md:hidden fixed bottom-0 justify-center w-full z-999">
             <button class="bg-cocoa text-beton rounded-xl px-5 py-2 m-3  shadow-cocoa shadow-md hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">
                 Added to your cart ! See cart here.
             </button>
         </div>
-    </footer>
+    </section>
 </body>
 </html>
