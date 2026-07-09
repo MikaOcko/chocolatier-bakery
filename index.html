@@ -45,9 +45,9 @@
 <body class="bg-cream">
     <!-- Header -->
     <header>
-        <div class="p-2 m-3 bg-inherit border-gold border-solid border-2 rounded-2xl flex items-center justify-between">
+        <div class="p-2 m-3 bg-inherit border-gold border-solid border rounded-3xl flex items-center justify-between">
             <!-- Logo -->
-            <div class="text-cocoa text-xl font-bold">
+            <div class="text-ink text-xl font-bold">
                 <a href="" >
                     <img src="" alt="">
                     Chocolatier
@@ -57,25 +57,25 @@
             <!-- Navigation desktop -->
             <nav class="hidden md:flex flex-row w-1/2 justify-center">
                 <ul class="flex flex-row gap-8">
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#menu">Menu</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#story">Our story</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#order">Order</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#contact">Contact</a>
                     </li>
                 </ul>
             </nav>
 
             <!-- Bouton Burger -->
-            <button class="md:hidden p-1 me-2 bg-white  border-gold border-solid border-2 rounded-2xl">
+            <button class="md:hidden p-1 me-2 bg-white  border-gold border-solid border rounded-3xl">
                 <svg xmlns="http://www.w3.org/2000/svg"
-                        class="w-6 h-6 text-cocoa"
+                        class="w-6 h-6 text-ink"
                         fill="none"
                         viewBox="0 0 24 24"
                         stroke="currentColor">
@@ -91,16 +91,16 @@
             <!-- Navigation mobile -->
             <!-- <nav class="md:hidden">
                 <ul class="flex flex-col gap-4">
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#menu">Menu</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#story">Our story</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#order">Order</a>
                     </li>
-                    <li class="text-cocoa hover:text-gold transition">
+                    <li class="text-ink hover:text-gold transition">
                         <a href="#contact">Contact</a>
                     </li>
                 </ul>
@@ -108,9 +108,41 @@
         </div>
     </header>
     <!-- Main -->
-     <section class="hero">
-        
-     </section>
+    <section class="hero">
+        <!-- on laptop -->
+        <div class="hidden md:grid bg-vanilla border border-gold border-solid p-5 m-3 rounded-3xl grid-cols-2 gap-4">
+            <div class="p-2 flex flex-col justify-between">
+                <p class="text-rose uppercase font-semibold mb-3 text-md">
+                    Small-batch pastries and chocolate
+                </p>
+                <h1 class="text-ink font-bold mb-3 text-5xl">
+                    Elegant backery boxes, made to order.
+                </h1>
+                <p class="text-cocoa mb-3">
+                    Choose from polished cakes, chocolate tarts, croissants, and seasonal party trays prepared for pickup.
+                </p>
+                <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 shadow-cocoa shadow-md hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">
+                    Order now
+                </button>
+            </div>
+            <div class="">
+                <img src="/assets/images/chocolate.jpg" alt="" class="border border-gold border-solid rounded-3xl shadow-cocoa shadow-md">
+            </div>
+        </div>
+
+        <!-- on mobile -->
+        <div class="p-4 bg-transparent md:hidden">
+            <p class="text-rose uppercase font-semibold mb-3 text-md">Small-batch pastries</p>
+            <h1 class="text-ink font-bold mb-3 text-5xl">Elegant backery boxes.</h1>
+            <p class="text-cocoa mb-3">Browse, add to cart, and place a pickup request.</p>
+            <button class="bg-cocoa text-beton rounded-3xl px-5 py-2 mb-3 hover:text-cocoa hover:bg-beton hover:border hover:border-cocoa transition">Order now</button>
+            <div class="w-screen-fit my-5">
+                <img src="/assets/images/chocolate.jpg" alt="" class="border border-gold border-solid rounded-3xl">
+            </div>
+        </div>
+
+    </section>
+
     <!-- Footer -->
 </body>
 </html>
